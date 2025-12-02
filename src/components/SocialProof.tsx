@@ -39,7 +39,7 @@ export function SocialProof() {
         >
           <h2 className="text-white mb-4">What travelers are saying</h2>
           <p className="text-xl text-neutral-400">
-            Real experiences from people exploring cities with NeonPath
+            Real experiences from people exploring cities with Lantern
           </p>
         </motion.div>
         

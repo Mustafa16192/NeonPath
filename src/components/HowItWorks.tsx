@@ -33,7 +33,7 @@ export function HowItWorks() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-white mb-4">How NeonPath works</h2>
+          <h2 className="text-white mb-4">How Lantern works</h2>
           <p className="text-xl text-neutral-400 max-w-2xl mx-auto">
             Three simple steps to exploring cities with confidence
           </p>

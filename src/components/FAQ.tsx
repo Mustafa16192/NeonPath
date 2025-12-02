@@ -10,7 +10,7 @@ const faqs = [
   {
     question: "Do I need mobile data?",
     answer:
-      "Yes, NeonPath requires an active internet connection for AR overlays, real-time events, and language translations. We recommend having a data plan or using local Wi-Fi when starting tours. Core tour routes and key phrases are cached once a tour begins, so brief connection drops won't interrupt your walk.",
+      "Yes, Lantern requires an active internet connection for AR overlays, real-time events, and language translations. We recommend having a data plan or using local Wi-Fi when starting tours. Core tour routes and key phrases are cached once a tour begins, so brief connection drops won't interrupt your walk.",
   },
   {
     question: "Does it work if I don't speak any of the language yet?",
@@ -50,7 +50,7 @@ export function FAQ() {
         >
           <h2 className="text-white mb-4">Frequently asked questions</h2>
           <p className="text-xl text-neutral-400">
-            Everything you need to know about NeonPath
+            Everything you need to know about Lantern
           </p>
         </motion.div>
         

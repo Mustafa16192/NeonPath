@@ -1,6 +1,6 @@
-# NeonPath
+# Lantern
 
-A dark, AR-inspired marketing site for NeonPath (Vite + React + Tailwind-style utilities).
+A dark, AR-inspired marketing site for Lantern (Vite + React + Tailwind-style utilities).
 
 ## Getting Started
 1. Install dependencies: `npm install`

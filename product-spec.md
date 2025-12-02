@@ -1,4 +1,4 @@
-# NeonPath – Product Spec
+# Lantern – Product Spec
 
 _Last updated: 2025-11-23_  
 _Status: Draft v0.3 – Synced to current landing page design_
@@ -9,11 +9,11 @@ _Status: Draft v0.3 – Synced to current landing page design_
 
 ### 1.1 One-line
 
-**NeonPath is a dark-mode travel companion that blends curated AR walking tours with a context-aware language coach, so travelers can explore cities like a local—one AR walk at a time.**
+**Lantern is a dark-mode travel companion that blends curated AR walking tours with a context-aware language coach, so travelers can explore cities like a local—one AR walk at a time.**
 
 ### 1.2 Hero paragraph (matches current design)
 
-City guides shouldn’t feel like spreadsheets. NeonPath gives you **curated AR walking routes** in the world’s most walkable neighborhoods, with overlays that explain what you’re seeing and what’s happening around you. At the same time, a **context-aware language coach** surfaces short, practical phrases you can actually try with locals. Put your headphones in, follow the glowing path, and let the city—and your language—come alive.
+City guides shouldn’t feel like spreadsheets. Lantern gives you **curated AR walking routes** in the world’s most walkable neighborhoods, with overlays that explain what you’re seeing and what’s happening around you. At the same time, a **context-aware language coach** surfaces short, practical phrases you can actually try with locals. Put your headphones in, follow the glowing path, and let the city—and your language—come alive.
 
 ### 1.3 Problem
 
@@ -27,7 +27,7 @@ Result: they bounce between multiple apps, keep their eyes glued to their phone,
 
 ### 1.4 Solution
 
-NeonPath brings exploration and language into a single, polished experience:
+Lantern brings exploration and language into a single, polished experience:
 
 - **AR night walks** that guide you through real streets with neon-style overlays on buildings, squares, and venues.
 - **Just-in-time language prompts** that suggest phrases based on where you are and what you’re doing.
@@ -66,13 +66,13 @@ NeonPath brings exploration and language into a single, polished experience:
 ### 3.2 Secondary User – Digital Nomad
 
 - 2–6 weeks in a city.
-- Uses NeonPath for first few nights and then to discover new areas/events.
+- Uses Lantern for first few nights and then to discover new areas/events.
 - Cares about repeatable routes and café/bar language skills.
 
 ### 3.3 Example Scenarios
 
 1. **Landing in Barcelona**
-   - Opens NeonPath, sees “Gothic Quarter First Night Walk.”
+   - Opens Lantern, sees “Gothic Quarter First Night Walk.”
    - Checks duration/difficulty, taps “Start walk.”
    - Follows AR path through alleys, learns tap-friendly phrases for ordering tapas.
 
@@ -102,7 +102,7 @@ NeonPath brings exploration and language into a single, polished experience:
 
 ### 5.1 Name & Feel
 
-- Name: **NeonPath**
+- Name: **Lantern**
 - Visual metaphor: neon reflections on wet pavement, subtle grid lines, soft glows.
 - Not cyberpunk; grounded in real cities, with a hint of sci-fi polish.
 
@@ -154,7 +154,7 @@ NeonPath brings exploration and language into a single, polished experience:
 
 **Nav bar**
 
-- Left: NeonPath logo (glyph + wordmark).
+- Left: Lantern logo (glyph + wordmark).
 - Center/right: links (Cities, How it works, Stories), language switch (optional), “Get the app” button.
 - Dark-transparent background; slight blur on scroll.
 

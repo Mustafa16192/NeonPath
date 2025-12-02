@@ -39,7 +39,7 @@ export function Footer() {
               <div className="bg-gradient-to-br from-cyan-500 to-teal-500 rounded-xl p-2.5 shadow-lg shadow-cyan-500/25">
                 <MapPin className="size-6 text-white" />
               </div>
-              <span className="text-xl text-white">NeonPath</span>
+              <span className="text-xl text-white">Lantern</span>
             </div>
             <p className="text-neutral-400 leading-relaxed mb-8 max-w-sm">
               Explore cities like a local, one AR walk at a time. Curated tours and contextual language coaching for confident travelers.
@@ -131,7 +131,7 @@ export function Footer() {
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.4 }}
         >
-          <p>© 2025 NeonPath. All rights reserved.</p>
+          <p>© 2025 Lantern. All rights reserved.</p>
         </motion.div>
       </div>
     </footer>

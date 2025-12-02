@@ -34,7 +34,7 @@ export function Header() {
             <div className="bg-gradient-to-br from-cyan-500 to-teal-500 rounded-xl p-2 shadow-lg shadow-cyan-500/25">
               <MapPin className="size-5 text-white" />
             </div>
-            <Link to="/" className="text-xl text-white">NeonPath</Link>
+            <Link to="/" className="text-xl text-white">Lantern</Link>
           </div>
           
           {/* Navigation */}
